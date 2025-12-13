@@ -1,2 +1,3 @@
 # bookbot
-A foundational Command-Line Interface (CLI) application built in Python for analyzing text files.
+
+BookBot is my first [Boot.dev](https://www.boot.dev) project!
